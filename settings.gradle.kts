@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google()
         mavenCentral()
@@ -15,8 +16,19 @@ dependencyResolutionManagement {
 
 
 rootProject.name = "Location Spoofer"
-include(":locationSpoofer")
-include(":baselineprofile")
-include(":proto")
-include(":tests")
-include(":androidTest")
+include(":app")
+//include(":baselineprofile")
+include(":core:datastore-proto")
+include(":core:domain")
+include(":core:data")
+include(":core:ui")
+include(":feature:map")
+include(":feature:saved")
+include(":feature:settings")
+include(":core:datastore")
+include(":core:network")
+include(":core:network-proto")
+include(":core:designsystem")
+include(":core:spoofer")
+include(":core:location")
+include(":core:common")

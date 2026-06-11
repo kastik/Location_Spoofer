@@ -1,0 +1,28 @@
+syntax = "proto3";
+package com.kastik.locationspoofer.datastore.proto;
+option java_package = "com.kastik.locationspoofer.datastore.proto";
+option java_multiple_files = true;
+
+import "com.kastik.locationspoofer.datastore.proto/lat_lng.proto";
+
+
+message UserPreferencesProto{
+  int32 version = 1;
+  bool enable_xposed = 2;
+  bool disable_marker_zooming = 3;
+  bool denied_location = 4;
+  bool asked_location = 5;
+  bool asked_notification = 6;
+  bool denied_notifications = 7;
+  bool denied_mock = 8;
+  ThemeProto theme = 9;
+  bool resolve_routes = 10;
+  bool enableStatusBarSavedRoutes = 11;
+  bool loopRoutesWhenFinished = 12;
+}
+
+enum ThemeProto {
+  SYSTEM = 0;
+  DARK = 1;
+  LIGHT = 2;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+package com.kastik.locationspoofer.datastore.proto;
+option java_package = "com.kastik.locationspoofer.datastore.proto";
+option java_multiple_files = true;
+
+message LatLngProto {
+  double latitude = 1;
+  double longitude = 2;
+}
