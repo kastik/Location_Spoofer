@@ -1,0 +1,26 @@
+syntax = "proto3";
+package com.kastik.locationspoofer.datastore.proto;
+option java_package = "com.kastik.locationspoofer.datastore.proto";
+option java_multiple_files = true;
+
+import "com.kastik.locationspoofer.datastore.proto/lat_lng.proto";
+
+
+message SavedRoutesProto {
+  int32 version = 1;
+  repeated SavedRouteProto routes = 2;
+}
+
+message SavedRouteProto {
+  int32 version = 1;
+  string originName = 2;
+  string destinationName = 3;
+  string encoded_polyline = 4;
+  repeated LatLngProto intermediates = 5;
+}
+
+message ViewPortProto {
+  LatLngProto low = 1;
+  LatLngProto high = 2;
+}
+

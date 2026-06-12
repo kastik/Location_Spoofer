@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_saved_locations">Saved Locations</string>
+    <string name="title_saved_routes">Saved Routes</string>
+    <string name="title_saved_places">Saved Places</string>
+
+    <string name="title_empty_destinations">No saved routes or places yet</string>
+    <string name="body_empty_destinations">Mark places on the map and tap the Save button to keep them here.</string>
+</resources>

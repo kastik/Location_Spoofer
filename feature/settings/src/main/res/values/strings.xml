@@ -1,0 +1,7 @@
+<resources>
+    <string name="enable_search_bar_items">Show Saved Places and Routes on SearchBar</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+</resources>
